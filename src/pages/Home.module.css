@@ -1,0 +1,100 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding: 2rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.title {
+  text-align: center;
+  background-color: #f3f4f6;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 800px;
+}
+
+.title h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #111827;
+}
+
+.title h2 {
+  margin-top: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4b5563;
+}
+
+.listContainer {
+  width: 100%;
+  max-width: 600px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.listItem {
+  width: 100%;
+}
+
+.link {
+  display: block;
+  text-decoration: none;
+  background-color: black;
+  color: white;
+  padding: 1rem 1.2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+.link:hover {
+  background-color: #333;
+  transform: translateX(4px);
+}
+
+.linkSecondary {
+  display: block;
+  text-decoration: none;
+  background-color: #e5e7eb;
+  color: #111827;
+  padding: 1rem 1.2rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.linkSecondary:hover {
+  background-color: #d1d5db;
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .title h1 {
+    font-size: 1.4rem;
+  }
+
+  .title h2 {
+    font-size: 0.9rem;
+  }
+
+  .link,
+  .linkSecondary {
+    font-size: 0.9rem;
+    padding: 0.9rem;
+  }
+}

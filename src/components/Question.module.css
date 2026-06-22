@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+}
+
+.cardsContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8rem;
+}
+
+.card {
+  height: 12rem;
+  width: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 20px 20px 30px rgba(0, 0, 0, .05);
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.answer {
+  transition: opacity .2s ease-out;
+}
+
+.button {
+  display: flex;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: black;
+  color: white;
+
+  transition: background-color .2s ease-in-out, transform .2s ease-in-out;
+}
+
+.button:hover {
+  background-color: darkgray;
+}
+
+.button:active {
+  transform: scale(95%);
+}

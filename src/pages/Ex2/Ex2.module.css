@@ -1,0 +1,30 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex: 1;
+}
+
+.button {
+  display: flex;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: black;
+  color: white;
+
+  transition: background-color .2s ease-in-out, transform .2s ease-in-out;
+}
+
+.button:hover {
+  background-color: darkgray;
+}
+
+.button:active {
+  transform: scale(95%);
+}

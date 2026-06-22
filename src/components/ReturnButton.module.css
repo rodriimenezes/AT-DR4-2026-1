@@ -1,0 +1,28 @@
+.returnBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-family: sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.returnBtn:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.returnBtn:hover .arrow {
+  transform: translateX(-4px);
+}
+
+.returnBtn .arrow {
+  transition: transform 0.2s ease;
+}
